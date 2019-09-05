@@ -37,6 +37,7 @@ http://chr15m.github.io/fubbles/
 https://chr15m.github.io/GGJ2012/
 
 ### Asteroids TNG (chris)
+http://infinitelives.github.io/
 
 ### Infinite 8-Bit Platformer
 https://github.com/chr15m/Infinite8BitPlatformer
